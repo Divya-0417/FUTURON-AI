@@ -1,0 +1,11 @@
+
+fastapi
+uvicorn[standard]
+pydantic
+python-multipart
+mysql-connector-python
+python-dotenv
+PyJWT
+pwdlib[argon2]
+requests
+pypdf
